@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<!-- Documento HTML principal del simulador -->
+<head>
+
+    <!-- Configuración básica del documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título que aparece en la pestaña del navegador -->
+    <title>Simulador de Compra</title>
+
+    <!-- Conexión con la hoja de estilos principal -->
+    <link rel="stylesheet" href="css/main.css">
+
+    <!-- Importación de la fuente utilizada en el diseño -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Encabezado del sitio con el nombre del simulador y menú de navegación -->
+    <header class="header">
+        <div class="container nav">
+
+            <!-- Logo o título principal del proyecto -->
+            <h1 class="logo">Simulador JS</h1>
+
+            <!-- Menú simple de navegación (solo visual para el diseño) -->
+            <nav>
+                <ul>
+                    <li>Inicio</li>
+                    <li>Productos</li>
+                    <li>Información</li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Sección principal donde se explica el funcionamiento del simulador -->
+    <section class="hero container">
+
+        <div class="hero-text">
+
+            <!-- Título principal del simulador -->
+            <h2>Simulador de compra de productos</h2>
+
+            <!-- Explicación general del proyecto -->
+            <p>
+                Este proyecto simula una compra básica de productos utilizando JavaScript.
+                El usuario ingresa sus datos, selecciona artículos, confirma la compra
+                y obtiene un resumen final con el total acumulado.
+            </p>
+
+            <!-- Explicación del objetivo académico del simulador -->
+            <p>
+                El objetivo es aplicar variables, arrays, funciones, condicionales,
+                ciclos e interacción mediante prompt, confirm, alert y consola.
+            </p>
+
+            <!-- Botón que permite reiniciar el simulador recargando la página -->
+            <button class="btn" onclick="reiniciarSimulador()">
+                Reiniciar simulador
+            </button>
+
+        </div>
+
+        <!-- Elemento visual decorativo relacionado con JavaScript -->
+        <div class="hero-card">
+            <div class="cube">JS</div>
+        </div>
+
+    </section>
+
+    <!-- Sección que muestra los productos disponibles en el simulador -->
+    <section class="products container">
+
+        <h2>Productos disponibles</h2>
+
+        <!-- Grid que contiene las tarjetas de productos -->
+        <div class="product-grid">
+
+            <!-- Producto 1 -->
+            <div class="product">
+                <div class="icon">🖱️</div>
+                <h3>Mouse</h3>
+                <p>Accesorio esencial para navegación y trabajo.</p>
+                <span class="price">USD 20</span>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="product">
+                <div class="icon">⌨️</div>
+                <h3>Teclado</h3>
+                <p>Ideal para productividad y comodidad.</p>
+                <span class="price">USD 35</span>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="product">
+                <div class="icon">🖥️</div>
+                <h3>Monitor</h3>
+                <p>Pantalla ideal para estudio o entretenimiento.</p>
+                <span class="price">USD 200</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Sección informativa sobre el propósito del proyecto -->
+    <section class="info container">
+
+        <!-- Explicación del objetivo del simulador -->
+        <div class="info-card">
+            <h3>Objetivo</h3>
+            <p>
+                Aplicar conceptos fundamentales de JavaScript como variables,
+                arrays, funciones, condicionales y ciclos.
+            </p>
+        </div>
+
+        <!-- Explicación de cómo interactúa el usuario -->
+        <div class="info-card">
+            <h3>Interacción</h3>
+            <p>
+                El usuario interactúa mediante cuadros de diálogo prompt,
+                alert y confirm.
+            </p>
+        </div>
+
+        <!-- Explicación del resultado final del simulador -->
+        <div class="info-card">
+            <h3>Resultados</h3>
+            <p>
+                El sistema calcula el total de la compra y muestra un
+                resumen de los productos seleccionados.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Pie de página del proyecto -->
+    <footer class="footer">
+        <p>Entrega 1 - Simulador de compra con JavaScript</p>
+    </footer>
+
+    <!-- Conexión con el archivo JavaScript que contiene la lógica del simulador -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

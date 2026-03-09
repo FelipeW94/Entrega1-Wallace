@@ -1,0 +1,209 @@
+/* Reset básico para eliminar márgenes y padding por defecto del navegador */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* Estilo general del body */
+body{
+font-family:'Poppins',sans-serif; /* fuente principal */
+background:#0f172a; /* fondo oscuro */
+color:#f1f5f9; /* color de texto claro */
+min-height:100vh;
+}
+
+/* Contenedor general que centra el contenido */
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+/* Estilos del encabezado */
+.header{
+background:#020617;
+padding:20px 0;
+box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+/* Barra de navegación */
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+/* Logo del sitio */
+.logo{
+font-size:1.6rem;
+color:#38bdf8;
+}
+
+/* Lista del menú */
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+/* Sección principal del simulador */
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+padding:60px 0;
+}
+
+/* Título principal */
+.hero-text h2{
+font-size:2.2rem;
+margin-bottom:15px;
+color:#7dd3fc;
+}
+
+/* Párrafos de descripción */
+.hero-text p{
+line-height:1.8;
+margin-bottom:20px;
+}
+
+/* Botón para reiniciar el simulador */
+.btn{
+background:#0284c7;
+border:none;
+padding:12px 22px;
+border-radius:8px;
+color:white;
+cursor:pointer;
+}
+
+/* Contenedor del elemento visual JS */
+.hero-card{
+display:flex;
+justify-content:center;
+}
+
+/* Cubo decorativo con las letras JS */
+.cube{
+width:150px;
+height:150px;
+background:linear-gradient(145deg,#0284c7,#38bdf8);
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:20px;
+font-size:3rem;
+font-weight:bold;
+box-shadow:0 20px 40px rgba(0,0,0,0.4);
+transform:rotateX(20deg) rotateY(-20deg);
+}
+
+/* Sección donde se muestran los productos */
+.products{
+padding:40px 0;
+}
+
+/* Título de la sección de productos */
+.products h2{
+text-align:center;
+margin-bottom:30px;
+color:#7dd3fc;
+}
+
+/* Grid que organiza las tarjetas de productos */
+.product-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+/* Tarjeta individual de cada producto */
+.product{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:15px;
+text-align:center;
+transition:.3s;
+}
+
+/* Efecto al pasar el mouse sobre el producto */
+.product:hover{
+transform:translateY(-8px);
+box-shadow:0 15px 25px rgba(0,0,0,0.4);
+}
+
+/* Icono del producto */
+.icon{
+font-size:2.5rem;
+margin-bottom:10px;
+}
+
+/* Nombre del producto */
+.product h3{
+margin-bottom:12px;
+color:#93c5fd;
+}
+
+/* Descripción del producto */
+.product p{
+line-height:1.6;
+margin-bottom:18px;
+}
+
+/* Precio del producto */
+.price{
+display:inline-block;
+margin-top:15px;
+background:#0284c7;
+padding:8px 18px;
+border-radius:30px;
+font-weight:bold;
+}
+
+/* Sección de información del proyecto */
+.info{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+padding:40px 0;
+}
+
+/* Tarjetas informativas */
+.info-card{
+background:rgba(255,255,255,0.05);
+padding:25px;
+border-radius:15px;
+}
+
+/* Título de las tarjetas informativas */
+.info-card h3{
+margin-bottom:15px;
+color:#7dd3fc;
+}
+
+/* Pie de página del sitio */
+.footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:40px;
+}
+
+/* Ajustes para pantallas pequeñas */
+@media(max-width:900px){
+
+.hero{
+grid-template-columns:1fr;
+}
+
+.product-grid{
+grid-template-columns:1fr;
+}
+
+.info{
+grid-template-columns:1fr;
+}
+
+}
